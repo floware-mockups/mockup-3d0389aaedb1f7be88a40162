@@ -1,0 +1,281 @@
+{
+  "title": "Catalogo corsi di formazione",
+  "description": "Consulta i corsi interni, verifica date e disponibilità e registra nuove proposte formative.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "catalogo-corsi",
+      "title": "Catalogo corsi",
+      "description": "Panoramica dei corsi disponibili, con docente, calendario e posti residui.",
+      "metrics": [
+        {
+          "label": "Corsi attivi",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "46"
+        },
+        {
+          "label": "Prossime edizioni",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Corso",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Comunicazione chiara",
+          "Competenze trasversali",
+          "Lumo Vela",
+          "12/09/2026",
+          "8"
+        ],
+        [
+          "Strumenti per i progetti",
+          "Organizzazione",
+          "Nubi Riva",
+          "14/09/2026",
+          "6"
+        ],
+        [
+          "Scrittura amministrativa",
+          "Competenze trasversali",
+          "Vela Nori",
+          "16/09/2026",
+          "4"
+        ],
+        [
+          "Dati per le decisioni",
+          "Competenze digitali",
+          "Lumo Tera",
+          "18/09/2026",
+          "7"
+        ],
+        [
+          "Accoglienza allo sportello",
+          "Servizi interni",
+          "Nubi Sera",
+          "21/09/2026",
+          "5"
+        ],
+        [
+          "Gestione del tempo",
+          "Organizzazione",
+          "Riva Lumo",
+          "23/09/2026",
+          "3"
+        ],
+        [
+          "Fogli di calcolo pratici",
+          "Competenze digitali",
+          "Tera Vela",
+          "25/09/2026",
+          "9"
+        ],
+        [
+          "Collaborare in gruppo",
+          "Competenze trasversali",
+          "Sera Nubi",
+          "28/09/2026",
+          "4"
+        ]
+      ],
+      "form": [
+        "Corso",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "categorie-formative",
+      "title": "Categorie formative",
+      "description": "Esplora l'offerta per area e consulta obiettivi e durata dei corsi.",
+      "metrics": [
+        {
+          "label": "Aree formative",
+          "value": "4"
+        },
+        {
+          "label": "Corsi in catalogo",
+          "value": "8"
+        },
+        {
+          "label": "Ore complessive",
+          "value": "42"
+        }
+      ],
+      "columns": [
+        "Categoria",
+        "Corso",
+        "Obiettivo",
+        "Durata"
+      ],
+      "rows": [
+        [
+          "Competenze trasversali",
+          "Comunicazione chiara",
+          "Rendere più efficaci gli scambi di lavoro",
+          "6 ore"
+        ],
+        [
+          "Organizzazione",
+          "Strumenti per i progetti",
+          "Pianificare attività e passaggi operativi",
+          "5 ore"
+        ],
+        [
+          "Competenze trasversali",
+          "Scrittura amministrativa",
+          "Produrre testi chiari e ordinati",
+          "6 ore"
+        ],
+        [
+          "Competenze digitali",
+          "Dati per le decisioni",
+          "Leggere indicatori e tabelle",
+          "5 ore"
+        ],
+        [
+          "Servizi interni",
+          "Accoglienza allo sportello",
+          "Gestire richieste e orientamento iniziale",
+          "4 ore"
+        ],
+        [
+          "Organizzazione",
+          "Gestione del tempo",
+          "Definire priorità e pianificare il lavoro",
+          "4 ore"
+        ],
+        [
+          "Competenze digitali",
+          "Fogli di calcolo pratici",
+          "Organizzare dati con formule essenziali",
+          "6 ore"
+        ],
+        [
+          "Competenze trasversali",
+          "Collaborare in gruppo",
+          "Condividere responsabilità e risultati",
+          "6 ore"
+        ]
+      ],
+      "form": [
+        "Categoria",
+        "Corso",
+        "Obiettivo",
+        "Durata"
+      ]
+    },
+    {
+      "id": "edizioni-corsi",
+      "title": "Edizioni e iscrizioni",
+      "description": "Consulta le singole edizioni e il numero di iscrizioni confermate.",
+      "metrics": [
+        {
+          "label": "Edizioni programmate",
+          "value": "8"
+        },
+        {
+          "label": "Iscrizioni confermate",
+          "value": "58"
+        },
+        {
+          "label": "Edizioni quasi complete",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Corso",
+        "Data",
+        "Sede",
+        "Docente",
+        "Iscritti",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Comunicazione chiara",
+          "12/09/2026",
+          "Sala Lume",
+          "Lumo Vela",
+          "12",
+          "8"
+        ],
+        [
+          "Strumenti per i progetti",
+          "14/09/2026",
+          "Sala Nubi",
+          "Nubi Riva",
+          "14",
+          "6"
+        ],
+        [
+          "Scrittura amministrativa",
+          "16/09/2026",
+          "Aula Riva",
+          "Vela Nori",
+          "16",
+          "4"
+        ],
+        [
+          "Dati per le decisioni",
+          "18/09/2026",
+          "Sala Lume",
+          "Lumo Tera",
+          "11",
+          "7"
+        ],
+        [
+          "Accoglienza allo sportello",
+          "21/09/2026",
+          "Aula Sera",
+          "Nubi Sera",
+          "15",
+          "5"
+        ],
+        [
+          "Gestione del tempo",
+          "23/09/2026",
+          "Sala Nubi",
+          "Riva Lumo",
+          "17",
+          "3"
+        ],
+        [
+          "Fogli di calcolo pratici",
+          "25/09/2026",
+          "Aula Riva",
+          "Tera Vela",
+          "9",
+          "9"
+        ],
+        [
+          "Collaborare in gruppo",
+          "28/09/2026",
+          "Aula Sera",
+          "Sera Nubi",
+          "13",
+          "4"
+        ]
+      ],
+      "form": [
+        "Corso",
+        "Data",
+        "Sede",
+        "Docente",
+        "Iscritti",
+        "Posti disponibili"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
